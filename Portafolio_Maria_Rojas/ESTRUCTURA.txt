@@ -1,0 +1,16 @@
+Portafolio_Maria_Rojas/
+├── index.html
+├── style.css
+├── script.js
+├── LEEME_PRIMERO.txt
+├── ESTRUCTURA.txt
+└── assets/
+    ├── imagenes/
+    │   └── foto-perfil.jpg (debes agregarla)
+    ├── proyectos/
+    │   ├── hope-hands-presentacion.jpg (debes agregarla)
+    │   └── hope-hands-presentacion.pdf (debes agregarla)
+    ├── documentos/
+    │   └── CV-Maria-Rojas.pdf (debes agregarlo)
+    └── certificados/
+        └── tus certificados PDF o imágenes

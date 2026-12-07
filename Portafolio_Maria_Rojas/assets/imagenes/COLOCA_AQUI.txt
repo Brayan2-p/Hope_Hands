@@ -1,0 +1,2 @@
+Coloca aquí tu foto de perfil con el nombre exacto: foto-perfil.jpg
+Puedes añadir más imágenes. Para mostrarlas, agrega su ruta en index.html.

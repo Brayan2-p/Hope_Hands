@@ -1,0 +1,5 @@
+Coloca aquí los archivos visuales de tus proyectos.
+Para que los enlaces actuales funcionen, agrega:
+- hope-hands-presentacion.jpg
+- hope-hands-presentacion.pdf
+Puedes añadir otras imágenes y presentaciones.

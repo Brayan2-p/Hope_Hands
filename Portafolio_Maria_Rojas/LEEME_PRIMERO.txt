@@ -1,0 +1,78 @@
+PORTAFOLIO PERSONAL — MARÍA ROJAS
+=================================
+
+ESTE PAQUETE YA INCLUYE
+- index.html: textos, secciones, enlaces y contenido de la página.
+- style.css: colores, tamaños, tipografías, espacios y diseño adaptable.
+- script.js: menú para celular, navegación y ampliación de imágenes.
+- assets/imagenes/: fotografía de perfil y otras imágenes personales.
+- assets/proyectos/: imágenes y presentaciones de proyectos.
+- assets/documentos/: CV y documentos generales.
+- assets/certificados/: certificados y constancias.
+
+1. CÓMO ABRIR EL PORTAFOLIO
+1) Descomprime el archivo ZIP completo. No abras los archivos desde dentro del ZIP.
+2) Abre Visual Studio Code.
+3) Ve a Archivo > Abrir carpeta.
+4) Selecciona la carpeta llamada Portafolio_Maria_Rojas (la carpeta principal).
+5) En el panel izquierdo deben aparecer index.html, style.css, script.js y assets.
+6) Abre index.html. Para verlo, haz clic derecho y elige Open with Live Server.
+   Si no tienes Live Server, instala la extensión Live Server desde Extensions.
+   También puedes abrir index.html con doble clic desde el Explorador de Windows.
+
+2. DÓNDE CAMBIAR CADA COSA
+- Textos, títulos, secciones, enlaces, correo y fechas: index.html.
+- Colores, fuentes, fondos, tamaños, márgenes y apariencia: style.css.
+- Menú móvil, navegación y visor de imágenes: script.js. No necesitas tocarlo para cambiar textos o fotos.
+- Fotografías: assets/imagenes/.
+- Evidencias e imágenes de proyectos: assets/proyectos/.
+- CV: assets/documentos/.
+- Diplomas y certificados: assets/certificados/.
+
+3. CÓMO AÑADIR TUS FOTOS
+- Foto de perfil: coloca tu imagen en assets/imagenes/ y llámala foto-perfil.jpg.
+- Imagen principal de Hope Hands: assets/proyectos/hope-hands-presentacion.jpg.
+- Para otra foto, cópiala a la carpeta que corresponda y luego agrega una etiqueta <img> en index.html.
+- Si tu foto es PNG, cambia también la extensión en la ruta del HTML (por ejemplo .png).
+- Mantén los nombres exactamente iguales a los escritos en el HTML. Evita tildes y espacios en los nombres de archivo.
+
+4. CÓMO AÑADIR DOCUMENTOS
+- CV: guarda el PDF como assets/documentos/CV-Maria-Rojas.pdf.
+- Presentación de Hope Hands: assets/proyectos/hope-hands-presentacion.pdf.
+- Certificados: guarda cada PDF o imagen dentro de assets/certificados/. Para enlazar uno, agrega un enlace en index.html, por ejemplo:
+  <a href="assets/certificados/nombre-del-certificado.pdf" target="_blank" rel="noopener">Ver certificado</a>
+- Los PDF reales no vienen incluidos porque debes colocar tus documentos finales. Los enlaces del CV y de Hope Hands funcionarán cuando agregues esos archivos con esos nombres.
+
+5. DATOS QUE DEBES REVISAR ANTES DE PUBLICAR
+- El correo que aparece en el HTML: mariavitoriamontemegro02@gmail.com. Confirma que sea el correcto.
+- Sustituye https://www.linkedin.com/ por el enlace exacto de tu perfil de LinkedIn.
+- Revisa fechas, títulos, nombres de proyectos y descripciones.
+- Añade tu CV, foto y evidencias reales.
+- No publiques documentos con información privada que no quieras hacer pública.
+
+6. CÓMO CAMBIAR UN TEXTO
+1) Abre index.html.
+2) Presiona Ctrl + F y escribe una frase que aparezca en la página.
+3) Reemplaza solamente esa frase, sin borrar las etiquetas HTML alrededor.
+4) Guarda con Ctrl + S y revisa el navegador.
+
+7. CÓMO CAMBIAR COLORES
+1) Abre style.css.
+2) Busca :root al principio del archivo. Allí se encuentran las variables principales de color.
+3) Cambia los códigos hexadecimales (por ejemplo #f7f5f2) por el color deseado.
+4) Guarda y revisa el navegador.
+
+8. IMPORTANTE
+- No cambies los nombres de las carpetas assets, imagenes, proyectos, documentos o certificados sin actualizar las rutas en index.html.
+- No muevas index.html fuera de la carpeta principal: GitHub Pages lo necesita en la raíz.
+- Si una imagen o PDF no aparece, revisa que esté en la carpeta correcta y que el nombre coincida letra por letra.
+- Este sitio es estático: no necesita instalar Node.js ni ejecutar comandos para funcionar.
+
+
+SECCIÓN DE CERTIFICACIONES
+La sección ya está incluida en el menú superior como “Certificaciones”. Dentro de assets/certificados/ coloca tus archivos PDF usando estos nombres exactos:
+- MOS-Excel-Expert.pdf
+- Certificacion-Excel.pdf
+- Certificados-Ingles.pdf
+Los enlaces ya están preparados. Si todavía no tienes un archivo, puedes dejarlo pendiente; el enlace no abrirá hasta que agregues el PDF.
+Hackathon, ExpoTech y Expo de Logros aparecen aparte como experiencias y reconocimientos, no como certificaciones.
